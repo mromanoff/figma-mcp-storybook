@@ -1,0 +1,9 @@
+{
+  "codeConnect": {
+    "parser": "react",
+    "include": ["src/**/*.figma.tsx"],
+    "exclude": ["storybook-static/**", "node_modules/**"],
+    "label": "React",
+    "language": "typescript"
+  }
+}
