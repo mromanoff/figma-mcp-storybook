@@ -4,6 +4,8 @@ An agent-driven **design-to-code workflow**. Select a frame in Figma, and an AI 
 
 ![React](https://img.shields.io/badge/React-19-61dafb) ![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6) ![Storybook](https://img.shields.io/badge/Storybook-10-ff4785) ![Vite](https://img.shields.io/badge/Vite-8-646cff) ![MCP](https://img.shields.io/badge/Model_Context_Protocol-enabled-black)
 
+![Storybook docs for a Button generated from a Figma component: variants, hover states and a typed props table](docs/storybook-button.png)
+
 ## Why
 
 Design handoff is usually screenshots and redlines, and AI code generation usually ignores the components you already have. This project connects the two ends, so the agent works from **structured design data** (layout, tokens, variants) and **your own component library and story conventions**.
